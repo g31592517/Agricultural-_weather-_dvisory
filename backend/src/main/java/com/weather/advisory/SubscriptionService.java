@@ -72,7 +72,7 @@ public class SubscriptionService {
 
     private void simulateSendSMS(String phoneNumber, String message) {
         // SMS simulation - logs the message instead of actually sending
-        log.info("📱 SMS SIMULATION 📱");
+        log.info("SMS SIMULATION");
         log.info("To: {}", phoneNumber);
         log.info("Message: {}", message);
         log.info("Status: SMS would be sent via Africa's Talking or similar service");
